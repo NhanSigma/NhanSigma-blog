@@ -1,0 +1,6 @@
+{
+  "name": "Pwn CTF Writeups Portfolio",
+  "description": "Trang cá nhân chia sẻ bài viết, write-up giải đề CTF mảng Pwnable nâng cao, đi kèm công cụ mô phỏng bộ nhớ, lập trình shellcode, công cụ tính offset và quản lý bài viết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
